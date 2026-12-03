@@ -2,10 +2,10 @@
   "userAdmonitions": {
     "loot": {
       "type": "loot",
-      "color": "204, 170, 0",
+      "color": "rgb(204, 170, 0)",
       "icon": {
         "name": "coins",
-        "type": "font-awesome"
+        "type": "fas"
       },
       "command": false,
       "title": "Loot",
@@ -14,7 +14,7 @@
     },
     "lore": {
       "type": "lore",
-      "color": "255, 185, 128",
+      "color": "rgb(255, 185, 128)",
       "icon": {
         "type": "rpg",
         "name": "book"
@@ -26,7 +26,7 @@
     },
     "narrate": {
       "type": "narrate",
-      "color": "187, 226, 214",
+      "color": "rgb(187, 226, 214)",
       "icon": {
         "type": "obsidian",
         "name": "lucide-megaphone"
@@ -39,10 +39,10 @@
     },
     "danger": {
       "type": "danger",
-      "color": "240, 56, 56",
+      "color": "rgb(240, 56, 56)",
       "icon": {
         "name": "skull",
-        "type": "font-awesome"
+        "type": "fas"
       },
       "command": false,
       "title": "Danger!",
@@ -53,25 +53,25 @@
   },
   "syntaxHighlight": false,
   "copyButton": false,
-  "version": "11.0.0",
+  "version": "12.0.11",
   "autoCollapse": false,
   "defaultCollapseType": "open",
   "injectColor": true,
   "parseTitles": true,
   "dropShadow": true,
   "hideEmpty": false,
+  "icons": [
+    "rpg",
+    "fas"
+  ],
+  "rpgDownloadedOnce": true,
+  "useSnippet": false,
+  "snippetPath": "custom-admonitions.2a6586",
   "open": {
     "admonitions": true,
     "icons": true,
     "other": true,
     "advanced": false
   },
-  "icons": [
-    "rpg"
-  ],
-  "useFontAwesome": true,
-  "rpgDownloadedOnce": true,
-  "msDocConverted": false,
-  "useSnippet": false,
-  "snippetPath": "custom-admonitions.2a6586"
+  "useFontAwesome": false
 }

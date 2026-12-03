@@ -11,10 +11,14 @@
             "id": "8c5bb5b7a6be0d8e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Documentation/01- Getting Started.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "01- Getting Started"
             }
           }
         ]
@@ -38,7 +42,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -196,7 +202,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 239.5
+    "width": 318.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -216,6 +222,12 @@
   },
   "active": "8c5bb5b7a6be0d8e",
   "lastOpenFiles": [
+    "Templates/Events/Event.md",
+    "README.md",
+    "Templates/Characters/Character.md",
+    "Documentation/03- Community Plugins.md",
+    "Documentation/02- Best Practices.md",
+    "Documentation/01- Getting Started.md",
     "Templates/PF2e/Material- Magical Item pf2e.md",
     "Templates/Narrative/Storyline.md",
     "Templates/PF2e/PF2e.md",
@@ -224,26 +236,20 @@
     "Templates/Technology/Tech- Medical.md",
     "Templates/Technology/Tech- Manufacturing.md",
     "Templates/Technology/Tech- Magical.md",
-    "README.md",
     "Templates/Location/Location- Dungeon.md",
     "Templates/Characters/Character- God.md",
-    "Templates/Characters/Character.md",
     "Templates/Groups/Group- Combat.md",
     "Templates/Narrative/Session Note.md",
     "Documentation/Images/quick-tagger-example.png",
     "Documentation/Images/tags-example-gods.png",
-    "Documentation/03- Community Plugins.md",
-    "Documentation/02- Best Practices.md",
     "Documentation/Images/landmark-example.png",
     "Templates/Categories/Main Category Folder Note.md",
     "Templates/Categories/Subcategory Folder Note.md",
     "Templates/Templates.md",
     "Templates/Categories/Folder Note Template.md",
     "04-.md",
-    "Documentation/01- Getting Started.md",
     "Documentation/04- Git and Obsidian.md",
     "Documentation/Documentation.md",
-    "Templates/Events/Event.md",
     "Templates/Technology/Tech- Transportation.md",
     "Templates/Technology/Tech- Culture.md",
     "Technology",

@@ -22,6 +22,7 @@ char_status:
 > | Status |  |
 > | Languages |  |
 > | Relatives |   |
+
 # About {{Title}}
 
 

@@ -1,16 +1,17 @@
 ---
 tags:
   - event
-fc-date: 
-fc-category: 
+fc-date:
+fc-category:
 aat-render-enabled: false
 timelines:
   - World History
-fc-end: 
-fc-display-name: 
-aliases: 
-aat-event-body: 
+fc-end:
+fc-display-name:
+aliases:
+aat-event-body:
 aat-event-picture:
+fc-calendar:
 ---
 > [!infobox]
 > # `{{title}}`

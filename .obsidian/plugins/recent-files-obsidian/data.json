@@ -1,6 +1,30 @@
 {
   "recentFiles": [
     {
+      "basename": "01- Getting Started",
+      "path": "Documentation/01- Getting Started.md"
+    },
+    {
+      "basename": "Event",
+      "path": "Templates/Events/Event.md"
+    },
+    {
+      "basename": "README",
+      "path": "README.md"
+    },
+    {
+      "basename": "Character",
+      "path": "Templates/Characters/Character.md"
+    },
+    {
+      "basename": "03- Community Plugins",
+      "path": "Documentation/03- Community Plugins.md"
+    },
+    {
+      "basename": "02- Best Practices",
+      "path": "Documentation/02- Best Practices.md"
+    },
+    {
       "basename": "Material- Magical Item pf2e",
       "path": "Templates/PF2e/Material- Magical Item pf2e.md"
     },
@@ -23,10 +47,6 @@
     {
       "basename": "Tech- Magical",
       "path": "Templates/Technology/Tech- Magical.md"
-    },
-    {
-      "basename": "README",
-      "path": "README.md"
     }
   ],
   "omittedPaths": [],

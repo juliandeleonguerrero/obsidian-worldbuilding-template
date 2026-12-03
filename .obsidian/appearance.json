@@ -4,5 +4,6 @@
   "translucency": false,
   "theme": "obsidian",
   "nativeMenus": false,
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [],
+  "showRibbon": true
 }
